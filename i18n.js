@@ -2,6 +2,27 @@
 (() => {
   'use strict';
   const dictionary = {
+    "Search ads":"Buscar anuncios",
+    "Oil change, tacos, jobs, prayer…":"Cambio de aceite, tacos, empleos, oración…",
+    "ZIP code":"Código postal",
+    "Your ZIP":"Tu código postal",
+    "Distance":"Distancia",
+    "25 miles":"25 millas",
+    "50 miles":"50 millas",
+    "Search":"Buscar",
+    "Use current location":"Usar ubicación actual",
+    "Clear search":"Borrar búsqueda",
+    "Searching nearby ads…":"Buscando anuncios cercanos…",
+    "No matching ads":"No hay anuncios coincidentes",
+    "Try different keywords, choose 50 miles, or clear the search.":"Prueba otras palabras clave, elige 50 millas o borra la búsqueda.",
+    "Search by keyword within 25 or 50 miles of a ZIP code or your current location. ZIP distances are approximate.":"Busca por palabra clave a 25 o 50 millas de un código postal o de tu ubicación actual. Las distancias por código postal son aproximadas.",
+    "Enter a five-digit ZIP code.":"Ingresa un código postal de cinco dígitos.",
+    "Could not find this ZIP code. Check it and try again.":"No se encontró este código postal. Revísalo e inténtalo de nuevo.",
+    "Could not find coordinates for this ZIP code.":"No se encontraron coordenadas para este código postal.",
+    "The ad service is still connecting. Please try again.":"El servicio de anuncios se está conectando. Inténtalo de nuevo.",
+    "Could not load ads. Please try again.":"No se pudieron cargar los anuncios. Inténtalo de nuevo.",
+    "ZIP location data from":"Datos de ubicación postal de",
+    "and":"y",
     "Create a business profile":"Crear un perfil de negocio",
     "Business profile":"Perfil del negocio",
     "Business neighborhood":"Vecindario del negocio",
@@ -129,6 +150,8 @@
     'Price: ':'Precio: ','Location: ':'Ubicación: '
   };
   const phrases = [
+    ['Search center: ','Centro de búsqueda: '],
+    ['Within ','Dentro de '],[' miles of ZIP ',' millas del código postal '],[' miles of your current location',' millas de tu ubicación actual'],['. ZIP distances are approximate. Ads without GPS or ZIP locations are excluded.','. Las distancias por código postal son aproximadas. Se excluyen los anuncios sin ubicación GPS ni código postal.'],[' Some ZIP locations could not load. Try searching again.',' No se pudieron cargar algunas ubicaciones postales. Intenta buscar de nuevo.'],[' · ZIP-center estimate',' · estimación desde el centro postal'],[' · 25 miles',' · 25 millas'],[' · 50 miles',' · 50 millas'],
     ['. Widen the distance, or be the first one up.','. Amplía la distancia o publica el primer anuncio.'],['No flyers','No hay anuncios'],['No gigs','No hay trabajos'],['No musical instruments','No hay instrumentos musicales'],['No local eateries','No hay restaurantes locales'],['No handymen','No hay servicios de reparación'],['No local services','No hay servicios locales'],[' within ',' a menos de '],[' miles of ',' millas de '],
     ['Approximate straight-line distance: ','Distancia aproximada en línea recta: '],['Less than 0.1 mile away','A menos de 0.1 millas'],
     [' miles away',' millas de distancia'],[' · GPS accuracy about ',' · Precisión GPS aproximada de '],[' metres.',' metros.'],
